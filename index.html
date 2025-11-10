@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin Wheel - Undian Pemenang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎡 Spin Wheel - Undian Pemenang</h1>
+        
+        <div class="main-content">
+            <div class="input-section">
+                <h2>Masukkan Nama Peserta</h2>
+                <p class="instruction">Salin dan tempel nama peserta (satu nama per baris):</p>
+                <textarea 
+                    id="nameInput" 
+                    placeholder="Contoh:&#10;Ahmad&#10;Budi&#10;Citra&#10;Dewi&#10;Eko"
+                    rows="10"
+                ></textarea>
+                <div class="button-group">
+                    <button id="loadNames" class="btn btn-primary">Muat Nama</button>
+                    <button id="clearNames" class="btn btn-secondary">Hapus Semua</button>
+                </div>
+                <div id="nameCount" class="name-count">0 nama dimuat</div>
+            </div>
+
+            <div class="wheel-section">
+                <div class="wheel-container">
+                    <canvas id="wheelCanvas"></canvas>
+                    <div class="wheel-center">
+                        <div class="pointer">▼</div>
+                    </div>
+                </div>
+                <div class="button-group">
+                    <button id="spinBtn" class="btn btn-spin" disabled>PUTAR!</button>
+                </div>
+                <div id="winnerDisplay" class="winner-display"></div>
+            </div>
+        </div>
+
+        <div class="participants-section">
+            <h3>Daftar Peserta</h3>
+            <div id="participantsList" class="participants-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
